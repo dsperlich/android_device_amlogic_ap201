@@ -9,7 +9,7 @@ BOARD_HAVE_BLUETOOTH_RTK_TV := true
 include hardware/realtek/rtkbt/rtkbt.mk
 
 PRODUCT_PACKAGES += \
-    DopinderBluetoothOverlay
+    AP201BluetoothOverlay
 
 ## GMS
 ifeq ($(WITH_GMS),true)
@@ -20,7 +20,7 @@ endif
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/init-files/init.amlogic.wifi_buildin.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.amlogic.wifi_buildin.rc \
     $(LOCAL_PATH)/init-files/init.amlogic.target.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.amlogic.target.rc \
-    $(LOCAL_PATH)/init-files/init.recovery.dopinder.rc:recovery/root/init.recovery.dopinder.rc
+    $(LOCAL_PATH)/init-files/init.recovery.ap201.rc:recovery/root/init.recovery.ap201.rc
 
 ## Keylayout (IR)
 PRODUCT_COPY_FILES += \
