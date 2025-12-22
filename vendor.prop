@@ -1,0 +1,32 @@
+#
+# Copyright (C) 2021-2023 The LineageOS Project
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+## Bluetooth
+bluetooth.device.default_name=AP201
+bluetooth.profile.a2dp.sink.enabled=false
+bluetooth.profile.avrcp.controller.enabled=false
+bluetooth.profile.hfp.ag.enabled=false
+bluetooth.profile.hfp.hf.enabled=false
+bluetooth.profile.map.client.enabled=false
+bluetooth.profile.map.server.enabled=true
+bluetooth.profile.opp.enabled=false
+bluetooth.profile.pan.panu.enabled=false
+bluetooth.profile.pbap.client.enabled=false
+bluetooth.profile.pbap.server.enabled=false
+
+# Dolby
+ro.vendor.platform.support.dolbyvision=false
+vendor.media.support.dolbyvision=false
+
+## NRDP
+ro.vendor.nrdp.modelgroup=AP201
+ro.vendor.nrdp.oemmodel=Amlogic_AP201
+
+## SOC
+ro.soc.model=AMLS905W2
+
+## Wi-Fi
+vendor.bcm_wifi=rtl
