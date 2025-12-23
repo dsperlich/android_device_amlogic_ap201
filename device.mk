@@ -6,7 +6,7 @@
 
 ## Bluetooth
 BOARD_HAVE_BLUETOOTH_RTK_TV := true
-include hardware/realtek/rtkbt/rtkbt.mk
+#include hardware/realtek/rtkbt/rtkbt.mk
 
 PRODUCT_PACKAGES += \
     AP201BluetoothOverlay
@@ -27,14 +27,14 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/Vendor_0001_Product_0001.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Vendor_0001_Product_0001.kl
 
 ## Netflix
-PRODUCT_PACKAGES += \
-    NetflixConfig 
+#PRODUCT_PACKAGES += \
+#    NetflixConfig 
 
 ## Wi-Fi
-PRODUCT_CFI_INCLUDE_PATHS += hardware/realtek/wlan/wpa_supplicant_8_lib
+#PRODUCT_CFI_INCLUDE_PATHS += hardware/realtek/wlan/wpa_supplicant_8_lib
 
 ## Inherit from the common tree product makefile
-$(call inherit-product, device/amlogic/g12-common/g12.mk)
+$(call inherit-product, device/amlogic/ne-common/ne.mk)
 
 ## Inherit from the proprietary files makefile
 #$(call inherit-product, vendor/amlogic/ap201/ap201-vendor.mk)
